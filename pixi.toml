@@ -1,0 +1,10 @@
+[workspace]
+authors = ["lb21z855 <loic.borcard@unibe.ch>"]
+channels = ["conda-forge"]
+name = "go_minknow"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
